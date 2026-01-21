@@ -1,69 +1,92 @@
-# 👋 Hi, I'm Shivam S. Pimple
+# 🎵 Spotify Web Player – UI Clone
 
-**Full-Stack Web Developer (MERN) | Software Engineering Student**
-
-I build **scalable, full-stack web applications** using modern technologies with a strong focus on **clean architecture, modular code, and real-world problem solving**.
+A visually accurate **Spotify Web Player UI clone** built using **HTML and CSS**, focusing on layout precision, dark theme design, and interactive hover effects.
 
 ---
 
-## 🚀 About Me
+## 📌 Project Overview
 
-I am a **B.Tech Information Technology student (2024–2028)** and a **MERN stack developer** actively working on full-stack projects.
+Music streaming platforms rely heavily on **clean UI, smooth navigation, and visual hierarchy**.  
+This project recreates the **Spotify Web Player interface**, replicating its layout, styling, and user experience for learning and practice purposes.
 
-- 🎓 IT Engineering student  
-- 💻 Full-Stack Web Developer (MERN)  
-- 🌱 Actively building and improving real-world projects  
-- 🛠️ Focused on backend APIs, frontend architecture, and databases  
-- 🎯 Goal: To become a production-ready Software Developer  
+---
+
+## 🎯 Objective
+
+To design and develop a **frontend-only Spotify clone** that:
+
+- Mimics Spotify’s modern dark UI  
+- Strengthens HTML & CSS layout skills  
+- Demonstrates Flexbox-based complex layouts  
+- Focuses on UI/UX precision and responsiveness  
+
+---
+
+## 🚀 Key Features
+
+- 🎧 **Sticky Top Navigation Bar**  
+- 🔍 **Search Bar UI** with icons and placeholders  
+- 📚 **Sidebar Library Section**  
+- 🎶 **Trending Songs, Artists, Albums & Charts Sections**  
+- 🃏 **Card-Based Layout** with hover animations  
+- ▶️ **Bottom Music Player UI**  
+- 🎨 **Spotify-style Dark Theme**  
+- 📱 **Responsive Design** using media queries  
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-- React.js  
-- Redux Toolkit  
-- Component-Based Architecture  
-- Responsive UI Design  
-- State Management  
-
-### Backend
-- Node.js  
-- Express.js  
-- RESTful APIs  
-- EJS Rendering  
-- Server Architecture  
-
-### Databases
-- MongoDB  
-- MySQL (SQL)  
-- Schema Design  
-- Data Relationships  
-- CRUD Operations  
-
-### Tools & Platforms
-- Git  
-- GitHub  
-- Hoppscotch  
-- VS Code  
-- API Testing  
+- HTML5  
+- CSS3  
+- Font Awesome Icons  
+- Google Fonts (Montserrat)  
 
 ---
 
-## 🎓 Professional Training
+## 🧩 Application Flow
 
-**Full-Stack Web Development (MERN) — Apna College (Sigma 8 Batch)**  
-Hands-on training in MERN stack development, React frontend architecture, RESTful backend APIs, database design, and end-to-end full-stack workflows.
-
----
-
-
-## 🌍 Let’s Connect
-
-- 💼 LinkedIn: Shivam Pimple  
-- 📧 Email: shivampimple29@gmail.com  
-- 🐙 GitHub: https://github.com/shivampimple29  
+1. User lands on the Spotify-style homepage  
+2. Navigation bar provides quick access to home and search  
+3. Sidebar displays library and playlist options  
+4. Main content shows songs, artists, albums, charts, and radio  
+5. Bottom music player UI remains fixed for playback controls  
 
 ---
 
-⭐ *This profile showcases my journey as a Full-Stack Web Developer and my continuous learning through real-world projects.*
+## 🎨 UI Highlights
+
+- Smooth hover effects on cards and buttons  
+- Floating play button animation on cards  
+- Clean typography and spacing  
+- Accurate Spotify color palette  
+- Fixed music player for realistic experience  
+
+---
+
+## 📈 Future Enhancements
+
+- 🎼 JavaScript-based audio playback  
+- 🔍 Functional search system  
+- ❤️ Playlist creation and likes  
+- ⚛️ React-based dynamic version  
+- 📱 Fully responsive mobile layout  
+
+---
+
+## 📜 Disclaimer
+
+This project is created **for educational purposes only**.  
+All images, logos, and names belong to **Spotify AB** and respective content owners.
+
+---
+
+## 📌 Conclusion
+
+The Spotify Web Player UI Clone demonstrates the ability to build a **complex, real-world interface** using only HTML and CSS.  
+It serves as a strong foundation for upgrading into **interactive and full-stack applications**.
+
+---
+
+⭐ *Focused on UI accuracy, layout mastery, and frontend fundamentals.*
